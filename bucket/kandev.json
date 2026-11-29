@@ -1,12 +1,12 @@
 {
-    "version": "0.104.0",
+    "version": "0.105.0",
     "description": "Manage tasks, orchestrate agents, review changes, and ship value",
     "homepage": "https://github.com/kdlbs/kandev",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kdlbs/kandev/releases/download/v0.104.0/kandev-windows-x64.tar.gz",
-            "hash": "2f698bd6e8344db9a0e1f9f42c81ca799543516ede250ee25b08f24b487447e9",
+            "url": "https://github.com/kdlbs/kandev/releases/download/v0.105.0/kandev-windows-x64.tar.gz",
+            "hash": "631b8c71a3bbb826f8b546ee8899dd59b0527752309ec1730be1f54ee0478884",
             "extract_dir": "kandev"
         }
     },
